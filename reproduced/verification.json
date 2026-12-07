@@ -1,0 +1,11 @@
+{
+  "replayed_choices": 720,
+  "matching_recorded_choices": 720,
+  "primary_seed_level_interaction_records": 120,
+  "fullbudget_interaction_records": 60,
+  "table4_groups": 6,
+  "seeds_per_group": 10,
+  "interval": "pointwise paired-seed t interval, df=9",
+  "test_probabilities_recomputed": false,
+  "new_training_runs": 0
+}

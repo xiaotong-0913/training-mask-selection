@@ -1,0 +1,89 @@
+{
+  "scope": "Selected original function bodies, reassembled with local imports; reproduction wrapper is new.",
+  "excerpts": [
+    {
+      "source": "mare/data.py",
+      "symbol": "Preprocessor",
+      "source_sha256": "3256899e344a40480b2d78775d48d32904d4f5e6738684dabb1b2a5879ef0232",
+      "excerpt_sha256": "a462f62aafcce975e4b5cb754d35a039fca86ceae2982df3820e4d81ec6674d2",
+      "body_modified": false
+    },
+    {
+      "source": "mare/data.py",
+      "symbol": "mcar_mask",
+      "source_sha256": "3256899e344a40480b2d78775d48d32904d4f5e6738684dabb1b2a5879ef0232",
+      "excerpt_sha256": "c9e7141be7f27d32c3b65c92b60c0f0dc13233e502240b9284450c3b4e8b3c4b",
+      "body_modified": false
+    },
+    {
+      "source": "mare/cross_task_evaluate.py",
+      "symbol": "select_epoch",
+      "source_sha256": "60136bfc94ab9b0f4c3343656124c3d16a6cb4cbe5d4dbc0f9743c91c69eb761",
+      "excerpt_sha256": "e1a1f529f9c8d4c4a61f834887aa6bb220d59d0985adf700122dbdc9f0479c0f",
+      "body_modified": false
+    },
+    {
+      "source": "mare/alignment.py",
+      "symbol": "objectives",
+      "source_sha256": "e663a2f74c2b0db38bc8ee5103bdf3e081df2bdc9652a812f5e21eb71d007c27",
+      "excerpt_sha256": "fb57c830ec759e07a867f4e53393f8b697882ab75d112811a6b5910108004619",
+      "body_modified": false
+    },
+    {
+      "source": "mare/alignment.py",
+      "symbol": "StopTracker",
+      "source_sha256": "e663a2f74c2b0db38bc8ee5103bdf3e081df2bdc9652a812f5e21eb71d007c27",
+      "excerpt_sha256": "161abcd42cd3241be1f8d42399911f0abd29e9dc2908b1d7f6677a8a15b0bf01",
+      "body_modified": false
+    },
+    {
+      "source": "mare/alignment.py",
+      "symbol": "make_model",
+      "source_sha256": "e663a2f74c2b0db38bc8ee5103bdf3e081df2bdc9652a812f5e21eb71d007c27",
+      "excerpt_sha256": "4589f081defa100200bd027942347efc4ed2857145eb12439cc98612b28e245e",
+      "body_modified": false
+    },
+    {
+      "source": "mare/augmentation.py",
+      "symbol": "strategy_probabilities",
+      "source_sha256": "a90c8884117bd2a294eca4877d261fe1803d3ef611f6edad681e625f9a809697",
+      "excerpt_sha256": "3e5ef31518ba8b4aec4f634503a9faf6c0e5af576451eecaf69090d4e24f2cc2",
+      "body_modified": false
+    },
+    {
+      "source": "mare/models.py",
+      "symbol": "predict",
+      "source_sha256": "a0d17b173bc2adea52d263eba5b4597404986d164e6f6764c6b610f1d7f284d8",
+      "excerpt_sha256": "a18233ab218857503aaf6f008306b12546a4ffd6353c6dfae449cc471ba71f12",
+      "body_modified": false
+    },
+    {
+      "source": "mare/run.py",
+      "symbol": "metrics",
+      "source_sha256": "30a830c3f5ac55119fb065c7ea509a21f3794e05e195be5dce365a4cc4efa527",
+      "excerpt_sha256": "70d91ff88e9ced179faaf922b7d5344c75506fe44849946e7372617d89bbb101",
+      "body_modified": false
+    },
+    {
+      "source": "mare/revision_r1.py",
+      "symbol": "run_trajectory",
+      "source_sha256": "e4ddcc70b579bfea67d16aa07f946740a7dbaa4be223267bd10418b7a4bc6300",
+      "excerpt_sha256": "e627a8356465cbd2c16b82f6e79bb8de9ff90a8ac8893fb2f25899350a2b6778",
+      "body_modified": false
+    }
+  ],
+  "data_exports": [
+    {
+      "source": "outputs/revision_r1_v1/results.csv",
+      "filter": "mask_group == 0",
+      "rows": 720,
+      "description": "All tasks, q values, seeds, four rules and two primary stopping regimes; selected columns only."
+    },
+    {
+      "source": "outputs/revision_r1_v1/validation/{dataset}/{seed}/{q}/curves.csv",
+      "filter": "mask_group == 0",
+      "rows": 9000,
+      "description": "All 90 primary training trajectories, every epoch; no test-based trajectory selection."
+    }
+  ]
+}
